@@ -41,14 +41,14 @@
   },
   "homepage": "https://venn.day",
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@eslint/js": "10.0.1",
     "@playwright/test": "1.65.1",
     "eslint": "10.15.0",
     "globals": "17.14.0",
-    "marked": "18.2.1",
+    "marked": "18.3.0",
     "prettier": "3.10.1",
-    "wrangler": "4.165.0"
+    "wrangler": "4.168.0"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "1.11.0"
